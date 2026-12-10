@@ -1,0 +1,43 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：关于页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container" style="max-width:800px;">
+      <div class="zhou-card zhou-panel">
+        <h1 style="font-size:24px;margin-bottom:12px;">关于本项目</h1>
+        <p style="margin-bottom:12px;">本站点为《高级网页设计I》三级项目作品，选题模仿知乎 PC 端问答社区。作者：周泆杞，学号：24001010102。</p>
+        <div class="zhou-section-title">实现目标</div>
+        <ul style="padding-left:18px;color:#444;line-height:1.9;margin-bottom:16px;">
+          <li>前台不少于 8 个页面，风格统一，结构完整</li>
+          <li>Node.js + SQLite 真实后端，统一 JSON 响应</li>
+          <li>登录注册、token 鉴权、后台三实体 CRUD</li>
+          <li>ECharts 仪表盘与 DeepSeek 大模型能力接入</li>
+        </ul>
+        <div class="zhou-section-title">本地运行</div>
+        <p style="color:#444;line-height:1.8;">进入 backend 目录执行 npm start，浏览器访问 http://localhost:3000 。管理员账号：admin / admin123。</p>
+      </div>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script>
+    ZhouApp.zhouRenderHeader('about');
+    ZhouApp.zhouRenderFooter();
+    ZhouApp.zhouInitBackTop();
+  </script>
+</body>
+</html>

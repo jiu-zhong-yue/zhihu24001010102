@@ -1,0 +1,51 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：AI 助手（DeepSeek）
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 助手 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container">
+      <div class="zhou-card zhou-panel">
+        <h1 style="font-size:22px;margin-bottom:8px;"><span class="zhou-icon-ai"></span> AI 回答助手</h1>
+        <p style="color:#8590a6;margin-bottom:16px;">后端调用 DeepSeek 大模型，密钥保存在服务端环境变量中，不暴露到前端。</p>
+        <div class="zhou-ai-box">
+          <div>
+            <div class="zhou-form-item">
+              <label>模式</label>
+              <select id="zhouAiMode">
+                <option value="answer">生成回答草稿</option>
+                <option value="summary">生成问题摘要</option>
+              </select>
+            </div>
+            <div class="zhou-form-item">
+              <label>问题内容</label>
+              <textarea id="zhouAiQuestion" rows="10" placeholder="输入你想咨询的问题..."></textarea>
+            </div>
+            <button class="zhou-btn zhou-btn-primary" id="zhouAiBtn" type="button">调用大模型</button>
+          </div>
+          <div>
+            <div class="zhou-section-title">模型输出</div>
+            <div class="zhou-ai-result" id="zhouAiResult">等待调用...</div>
+            <div class="zhou-meta" id="zhouAiMeta" style="margin-top:10px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_ai.js"></script>
+</body>
+</html>

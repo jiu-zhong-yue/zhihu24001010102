@@ -1,0 +1,62 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：注册页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>注册 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-auth-wrap">
+    <canvas id="zhouParticleCanvas"></canvas>
+    <div class="zhou-auth-card">
+      <h1>注册账号</h1>
+      <p class="zhou-desc">密码将使用 bcrypt 加密存储，并校验图形验证码。</p>
+      <form id="zhouRegisterForm">
+        <div class="zhou-form-item">
+          <label>用户名</label>
+          <input id="zhouUsername" placeholder="4-16 位字母数字下划线">
+          <div class="zhou-form-error" id="zhouUserErr"></div>
+        </div>
+        <div class="zhou-form-item">
+          <label>昵称</label>
+          <input id="zhouNickname" placeholder="展示给其他人的名字">
+          <div class="zhou-form-error" id="zhouNickErr"></div>
+        </div>
+        <div class="zhou-form-item">
+          <label>邮箱</label>
+          <input id="zhouEmail" placeholder="name@example.com">
+          <div class="zhou-form-error" id="zhouEmailErr"></div>
+        </div>
+        <div class="zhou-form-item">
+          <label>密码</label>
+          <input id="zhouPassword" type="password" placeholder="至少 6 位">
+          <div class="zhou-form-error" id="zhouPassErr"></div>
+        </div>
+        <div class="zhou-form-item">
+          <label>验证码</label>
+          <div class="zhou-captcha-row">
+            <input id="zhouCaptchaInput" placeholder="输入右侧验证码">
+            <div class="zhou-captcha-box" id="zhouCaptchaBox" title="点击刷新">----</div>
+          </div>
+          <div class="zhou-form-error" id="zhouCapErr"></div>
+        </div>
+        <button class="zhou-btn zhou-btn-primary" style="width:100%;height:40px;" type="submit">注册</button>
+      </form>
+      <p style="margin-top:14px;font-size:13px;color:#8590a6;">已有账号？<a href="/login.html" style="color:#056de8;">去登录</a></p>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_effects.js"></script>
+  <script src="/js/zhou_register.js"></script>
+</body>
+</html>

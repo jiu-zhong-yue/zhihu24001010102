@@ -1,0 +1,35 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：搜索结果页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container">
+      <div class="zhou-card zhou-panel">
+        <form id="zhouSearchForm" style="display:flex;gap:10px;">
+          <input id="zhouSearchInput" type="search" placeholder="搜索问题关键词" style="flex:1;height:40px;border:1px solid #ebebeb;border-radius:8px;padding:0 12px;">
+          <button class="zhou-btn zhou-btn-primary" type="submit">搜索</button>
+        </form>
+        <div class="zhou-meta" id="zhouSearchMeta" style="margin-top:12px;"></div>
+        <div id="zhouSearchResult"></div>
+        <div class="zhou-pager" id="zhouSearchPager"></div>
+      </div>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_search.js"></script>
+</body>
+</html>

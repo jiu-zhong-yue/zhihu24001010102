@@ -1,0 +1,47 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：提问页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>提问 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container" style="max-width:760px;">
+      <div class="zhou-card zhou-panel">
+        <h1 style="font-size:22px;margin-bottom:8px;">写下你的问题</h1>
+        <p style="color:#8590a6;margin-bottom:16px;">问题越具体，越容易获得高质量回答。</p>
+        <form id="zhouAskForm">
+          <div class="zhou-form-item">
+            <label>标题</label>
+            <input id="zhouTitle" placeholder="用一句话清楚描述你的问题">
+            <div class="zhou-form-error" id="zhouTitleErr"></div>
+          </div>
+          <div class="zhou-form-item">
+            <label>话题</label>
+            <select id="zhouTopic"></select>
+          </div>
+          <div class="zhou-form-item">
+            <label>问题描述</label>
+            <textarea id="zhouContent" rows="8" placeholder="补充背景、你的尝试与期望"></textarea>
+            <div class="zhou-form-error" id="zhouContentErr"></div>
+          </div>
+          <button class="zhou-btn zhou-btn-primary" type="submit">发布问题</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_ask.js"></script>
+</body>
+</html>

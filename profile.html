@@ -1,0 +1,57 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：个人中心
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人中心 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container zhou-grid-2">
+      <section class="zhou-card">
+        <div class="zhou-profile-head" id="zhouProfileHead"></div>
+        <div class="zhou-panel">
+          <div class="zhou-section-title">编辑资料</div>
+          <form id="zhouProfileForm">
+            <div class="zhou-form-item">
+              <label>昵称</label>
+              <input id="zhouNickname">
+            </div>
+            <div class="zhou-form-item">
+              <label>邮箱</label>
+              <input id="zhouEmail">
+            </div>
+            <div class="zhou-form-item">
+              <label>简介</label>
+              <textarea id="zhouBio" rows="3"></textarea>
+            </div>
+            <button class="zhou-btn zhou-btn-primary" type="submit">保存</button>
+          </form>
+        </div>
+      </section>
+      <aside>
+        <div class="zhou-card zhou-side-card">
+          <div class="zhou-section-title">搜索历史</div>
+          <ul class="zhou-history-list" id="zhouHistoryList"></ul>
+        </div>
+        <div class="zhou-card zhou-side-card">
+          <div class="zhou-section-title">本地收藏</div>
+          <ul class="zhou-history-list" id="zhouFavList"></ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_profile.js"></script>
+</body>
+</html>

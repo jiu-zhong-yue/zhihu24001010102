@@ -1,0 +1,36 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：话题列表页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>话题列表 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container">
+      <div class="zhou-card zhou-panel" style="margin-bottom:16px;">
+        <div class="zhou-section-title">话题广场</div>
+        <div id="zhouTopicFilter" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+        <div style="margin-top:14px;display:flex;gap:10px;">
+          <input id="zhouListFilterInput" type="search" placeholder="在当前列表中过滤标题..." style="flex:1;height:36px;border:1px solid #ebebeb;border-radius:8px;padding:0 12px;">
+          <button class="zhou-btn zhou-btn-primary" id="zhouListFilterBtn" type="button">过滤</button>
+        </div>
+      </div>
+      <div class="zhou-list-grid" id="zhouListGrid"></div>
+      <div class="zhou-pager" id="zhouListPager"></div>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_list.js"></script>
+</body>
+</html>

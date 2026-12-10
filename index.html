@@ -1,0 +1,66 @@
+<!--
+  姓名：周泆杞
+  学号：24001010102
+  时间：2026-12-03
+  页面：首页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - 知乎模仿站</title>
+  <link rel="stylesheet" href="/fonts/zhou-icons.css">
+  <link rel="stylesheet" href="/css/zhouyiqi.css">
+</head>
+<body>
+  <div id="zhouHeader"></div>
+  <main class="zhou-main">
+    <div class="zhou-container zhou-grid-2">
+      <section>
+        <div class="zhou-banner zhou-card" id="zhouHomeBanner">
+          <div class="zhou-banner-track" id="zhouBannerTrack"></div>
+          <div class="zhou-banner-dots"></div>
+        </div>
+
+        <div class="zhou-card zhou-panel" style="margin-top:16px;" id="zhouHomeTabs">
+          <div class="zhou-tabs">
+            <div class="zhou-tab is-active" data-tab="recommend">推荐</div>
+            <div class="zhou-tab" data-tab="hot">热榜</div>
+            <div class="zhou-tab" data-tab="follow">关注</div>
+          </div>
+          <div class="zhou-tab-panels">
+            <div class="zhou-tab-panel is-active" data-panel="recommend" id="zhouFeedRecommend"></div>
+            <div class="zhou-tab-panel" data-panel="hot" id="zhouFeedHot"></div>
+            <div class="zhou-tab-panel" data-panel="follow">
+              <div class="zhou-empty">登录后可关注话题，这里会展示你的关注动态。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="zhou-card zhou-side-card">
+          <div class="zhou-section-title">创作者中心</div>
+          <p style="color:#8590a6;font-size:13px;margin-bottom:12px;">写下你的问题，获得社区回答。</p>
+          <a class="zhou-btn zhou-btn-primary" href="/ask.html" style="width:100%;">去提问</a>
+        </div>
+        <div class="zhou-card zhou-side-card">
+          <div class="zhou-section-title">热门话题</div>
+          <div id="zhouSideTopics"></div>
+        </div>
+        <div class="zhou-card zhou-side-card">
+          <div class="zhou-section-title">AI 助手</div>
+          <p style="color:#8590a6;font-size:13px;margin-bottom:12px;">调用 DeepSeek 生成回答草稿或问题摘要。</p>
+          <a class="zhou-btn zhou-btn-ghost" href="/ai.html" style="width:100%;"><span class="zhou-icon-ai"></span> 打开 AI 助手</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <div id="zhouFooter"></div>
+
+  <script src="/js/zhou_common.js"></script>
+  <script src="/js/zhou_effects.js"></script>
+  <script src="/js/zhou_home.js"></script>
+</body>
+</html>
