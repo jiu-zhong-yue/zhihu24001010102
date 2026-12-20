@@ -14,7 +14,7 @@ OUT_DOCX = os.path.join(OUT_DIR, "24001010102-周泆杞.docx")
 OUT_DESKTOP = r"C:\Users\zhou\Desktop\24001010102-周泆杞.docx"
 PUBLISH_URL = os.environ.get(
     "ZHOU_PUBLISH_URL",
-    "https://gitee.com/zhou-yuqi_muyu/zhihu24001010102",
+    "https://github.com/jiu-zhong-yue/zhihu24001010102",
 )
 
 

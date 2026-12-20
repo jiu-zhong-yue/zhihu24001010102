@@ -4,7 +4,7 @@
 - 学号：24001010102
 - 选题：知乎（PC 端）
 - 后端路径：全栈（Node.js + Express + SQLite）
-- 发布地址：https://gitee.com/zhou-yuqi_muyu/zhihu24001010102
+- 发布地址：https://github.com/jiu-zhong-yue/zhihu24001010102 （Gitee：https://gitee.com/zhou-yuqi_muyu/zhihu24001010102）
 
 ## 项目概况
 
