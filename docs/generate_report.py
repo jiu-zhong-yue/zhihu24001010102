@@ -14,7 +14,7 @@ OUT_DOCX = os.path.join(OUT_DIR, "24001010102-周泆杞.docx")
 OUT_DESKTOP = r"C:\Users\zhou\Desktop\24001010102-周泆杞.docx"
 PUBLISH_URL = os.environ.get(
     "ZHOU_PUBLISH_URL",
-    "本地 Git 已初始化。请将仓库推送到 GitHub 或 Gitee 公开后，把网址填写于此。",
+    "https://gitee.com/zhou-yuqi_muyu/zhihu24001010102",
 )
 
 

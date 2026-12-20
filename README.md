@@ -4,7 +4,7 @@
 - 学号：24001010102
 - 选题：知乎（PC 端）
 - 后端路径：全栈（Node.js + Express + SQLite）
-- 发布地址：（本地 Git 已初始化。请推送到 GitHub 或 Gitee 公开仓库后，把网址写在本行与项目报告「发布地址」栏）
+- 发布地址：https://gitee.com/zhou-yuqi_muyu/zhihu24001010102
 
 ## 项目概况
 
